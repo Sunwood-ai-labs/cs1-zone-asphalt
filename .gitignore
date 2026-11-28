@@ -2,3 +2,4 @@
 /dist/
 *.user
 *.suo
+/tmp/

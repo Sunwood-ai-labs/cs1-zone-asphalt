@@ -1,40 +1,45 @@
-# Zone Asphalt
+# CS1 Zone Mods
 
-[日本語](README.ja.md)
+[日本語](README.ja.md) · [Releases](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases) · [Quick start](docs/quick-start.md) · [Troubleshooting](docs/troubleshooting.md)
 
-Zone Asphalt is a Cities: Skylines (2015) mod that automatically paves zoned ground and fills narrow grass strips between nearby paved surfaces. It uses the game's terrain and zoning data.
+Two independently installable mods for Cities: Skylines (2015).
 
-## What it does
+| Mod | What it does | Download |
+| --- | --- | --- |
+| **Zone Asphalt** | Paves zoned ground and fills narrow gaps using the surrounding pavement and elevated road geometry. | `ZoneAsphalt.zip` |
+| **Dual Road Access** | Lets buildings use streets on both sides and lets pedestrians cross continuous zoned ground. Includes adjustable zoning depth. | `DualRoadAccess.zip` |
 
-- Adds asphalt to residential, commercial, industrial and office zones, including plots waiting for buildings.
-- Fills narrow gaps connected to zoned pavement, using nearby paving and the footprint of elevated roads as boundaries. Gap filling skips underwater and field-covered ground.
-- Rebuilds the surface when zones change or a city loads. Clearing a zone removes its automatic paving wherever other pavement or gap rules no longer apply.
-
-This is a terrain appearance mod. Road access, zoning depth and simulation behavior are outside its scope. Gap detection uses a 4 m terrain grid, so some thin strips can remain. Compatibility with other mods that change terrain rendering varies. Use one automatic zoning pavement mod at a time.
+Install either mod or both. Each ZIP contains its own mod and the CitiesHarmony API. You can use the pedestrian crossing feature on asphalt, grass or other terrain as long as the zoning and route allow it.
 
 ## Install on Windows
 
 1. Subscribe to [Harmony 2 for Cities: Skylines](https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402) and enable it in the Content Manager.
-2. Download `ZoneAsphalt.zip` from GitHub Releases or build it below.
-3. Extract its contents into `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\ZoneAsphalt\`.
-4. Restart the game, enable **Zone Asphalt** in the Content Manager and open a city.
+2. Open [Releases](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases) and download the ZIP for each mod you want.
+3. Extract each ZIP into its own folder inside `%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\`. Name the folders `ZoneAsphalt` and `DualRoadAccess` respectively.
+4. Restart the game, enable the mods in the Content Manager and open a test copy of your city.
 
-To remove the automatic paving, disable Zone Asphalt and reload the city. The mod derives its changes from the city's existing data and uses no custom save data.
+## How they work
 
-## Build from source
+**Zone Asphalt** uses the game's 4 m terrain grid. It paves the six standard residential, commercial, industrial and office zone types. Gap filling uses nearby pavement as a boundary and skips water and field-covered ground. Clearing a zone updates the surface. To remove automatic pavement, disable the mod and reload your city.
 
-Enable .NET Framework 3.5 in Windows Features. In Steam, use **Browse local files** to find the game's install folder, then run the following from this repository.
+**Dual Road Access** considers both existing ground-level streets for buildings with suitable frontage. Pedestrians can use continuous zoned ground between streets when an unobstructed route is available. The entrance and exit use existing street lanes, and the crossing uses the ground itself. Vehicles use the roads to reach buildings.
+
+In **Options → Dual Road Access**, choose **32 m (default)**, **64 m** or **96 m** for the next city load. Previously saved extensions are retained. Land availability and the game's zone-block pool determine which roads can reach the requested depth. The same menu has separate switches for rear access and pedestrian crossings.
+
+See the [troubleshooting guide](docs/troubleshooting.md) for save handling and compatibility.
+
+## Build and test
+
+Enable .NET Framework 3.5 in Windows Features. In Steam, use **Browse local files** to find your Cities: Skylines install folder. From this repository, run:
 
 ```powershell
-.\build.ps1 -GamePath 'C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines'
+$game = 'C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines'
+.\build.ps1 -GamePath $game
+.\tests\Test-GapDetection.ps1 -GamePath $game
 ```
 
-The script builds `dist/ZoneAsphalt.zip` with the mod and the [CitiesHarmony API](https://github.com/boformer/CitiesHarmony). Build references come from your installed copy of the game. The ZIP contains the mod, the API and license notices.
-
-## Testing
-
-Run `tests/Test-GapDetection.ps1` with the same `-GamePath` after building. The test checks the gap decision on the compiled mod. In-game verification of this standalone build is pending.
+The build creates both ZIPs in `dist/`. Use `-Mod ZoneAsphalt` or `-Mod DualRoadAccess` to build only one mod. Build references come from your game installation. See [verification](docs/verification.md) for what was tested.
 
 ## License
 
-[MIT](LICENSE). See [third-party notices](THIRD-PARTY-NOTICES.txt) for the bundled CitiesHarmony API.
+[MIT](LICENSE). The [third-party notices](THIRD-PARTY-NOTICES.txt) cover the bundled CitiesHarmony API.
