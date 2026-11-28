@@ -10,7 +10,7 @@
 ## Dual Road Access
 
 - The packaged Dual Road Access build was loaded on the same game version with the default 32 m setting. Two test pedestrians crossed an existing zoned strip in opposite directions and rejoined their destination streets, about 104 m apart. The node, segment and lane counts were identical before and after.
-- A previous depth implementation in a city-specific build successfully saved and reloaded extended zoning. The public build is a preview. Compatibility with other game builds or other mods that patch zoning and paths has not been established.
+- A previous depth implementation in a city-specific build successfully saved and reloaded extended zoning. The packaged public build loaded with the default 32 m setting. Its 64 m and 96 m settings, native growth in the added rows and save/reload of extended rows have not been verified in game. Treat these settings as experimental. Compatibility with other game builds or mods that patch zoning and paths has not been established.
 
 ## Repeat the checks
 

@@ -24,7 +24,7 @@ Install either mod or both. Each ZIP contains its own mod and the CitiesHarmony 
 
 **Dual Road Access** considers both existing ground-level streets for buildings with suitable frontage. Pedestrians can use continuous zoned ground between streets when an unobstructed route is available. The entrance and exit use existing street lanes, and the crossing uses the ground itself. Vehicles use the roads to reach buildings.
 
-In **Options → Dual Road Access**, choose **32 m (default)**, **64 m** or **96 m** for the next city load. Previously saved extensions are retained. Land availability and the game's zone-block pool determine which roads can reach the requested depth. The same menu has separate switches for rear access and pedestrian crossings.
+In **Options → Dual Road Access**, choose **32 m (default)**, **64 m** or **96 m** for the next city load. Previously saved extensions are retained. Land availability and the game's zone-block pool determine which roads can reach the requested depth. The same menu has separate switches for rear access and pedestrian crossings. The 64 m and 96 m modes are experimental in this preview.
 
 See the [troubleshooting guide](docs/troubleshooting.md) for save handling and compatibility.
 
