@@ -1,0 +1,52 @@
+[
+  {
+    "file": "zone-before.jpg",
+    "capturedOn": "2026-11-29",
+    "game": "1.21.2-f5",
+    "build": "release build",
+    "dimensions": "1120x570",
+    "originalSha256": "95e9045e99087eea356aa58392805fefddc10ecc24fd46b1796872117ae23a2d",
+    "description": "Same camera before residential zoning.",
+    "sha256": "40cc2429e1b8739f6e2c5f8f7bb763d2cb3b87f32cb4a37b0b01e1f52feecdae"
+  },
+  {
+    "file": "zone-after.jpg",
+    "capturedOn": "2026-11-29",
+    "game": "1.21.2-f5",
+    "build": "release build",
+    "dimensions": "1120x570",
+    "originalSha256": "4aa1c5f1b98197d330e47d67a6220e09a022ba3e794cf18a48d10780c41e6705",
+    "description": "Same camera after painting four residential cells.",
+    "sha256": "91384e83b43775cd5f91f392349aa2547ab3757f36898013391e1811df49ec2d"
+  },
+  {
+    "file": "zone-cleared.jpg",
+    "capturedOn": "2026-11-29",
+    "game": "1.21.2-f5",
+    "build": "release build",
+    "dimensions": "1120x570",
+    "originalSha256": "57aca471ab493f7009b1b218972a0647850a7ada4334a36a8816e2484100c6d2",
+    "description": "Same camera after clearing four residential cells.",
+    "sha256": "356f3b7d93d155c8c2790f378d3a60ac933c39c01a5fe2bcf10d92480ce62b24"
+  },
+  {
+    "file": "gap-before.jpg",
+    "capturedOn": "2026-11-28",
+    "game": "1.21.2-f5",
+    "build": "development build",
+    "dimensions": "1400x540",
+    "originalSha256": "4165eb611f6b396597fe982a28872fe0f26da433d482b1c10728fc2cd3f8aa46",
+    "description": "Before enabling automatic gap infill.",
+    "sha256": "b09fd02e64b51ea8c787e406ec2accc9a1223876334966c1d85a69ae8bb35ca4"
+  },
+  {
+    "file": "gap-after.jpg",
+    "capturedOn": "2026-11-28",
+    "game": "1.21.2-f5",
+    "build": "development build",
+    "dimensions": "1400x540",
+    "originalSha256": "579c6ec2d7858a4e95dd3a3709e6bb70381e80931850e6c02954bc9f08292b49",
+    "description": "Same camera after enabling automatic gap infill.",
+    "sha256": "47c7246d47a729e11967a39dfc9d43b1c1f6ce8afe762b286a66a5522df07210"
+  }
+]

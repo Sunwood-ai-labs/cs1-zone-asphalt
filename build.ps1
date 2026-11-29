@@ -1,10 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)]
-    [string]$GamePath,
-
-    [ValidateSet("All", "ZoneAsphalt", "DualRoadAccess")]
-    [string]$Mod = "All"
+    [string]$GamePath
 )
 
 $ErrorActionPreference = 'Stop'
@@ -55,25 +52,19 @@ $api = Get-Dependency 'CitiesHarmony.API' '2.2.0' '883FA5D1B6FFC9A50276A9B5D32B4
 $harmony = Get-Dependency 'CitiesHarmony.Harmony' '2.2.2' '99A228082D750650CC85D854585CE31558A5A0A282FA87AF765E601CEE082891'
 
 $dist = Join-Path $PSScriptRoot 'dist'
-$modNames = if ($Mod -eq 'All') { 'ZoneAsphalt', 'DualRoadAccess' } else { $Mod }
-foreach ($name in $modNames) {
-    $stagedMod = Join-Path $dist $name
-    New-Item -ItemType Directory -Path $stagedMod -Force | Out-Null
-    $dll = Join-Path $stagedMod "$name.dll"
-    $sourcePath = Join-Path $PSScriptRoot "mods/$name/src"
-    $sources = Get-ChildItem -LiteralPath $sourcePath -Filter '*.cs' -File | Sort-Object Name
-    if (!$sources) { throw "No C# sources found for $name." }
+$mod = Join-Path $dist 'ZoneAsphalt'
+New-Item -ItemType Directory -Path $mod -Force | Out-Null
+$dll = Join-Path $mod 'ZoneAsphalt.dll'
+$sources = Get-ChildItem (Join-Path $PSScriptRoot 'src') -Filter '*.cs' -File | Sort-Object Name
+$arguments = @('/nologo', '/target:library', '/optimize+', "/out:$dll")
+$arguments += ($references + @($api, $harmony)) | ForEach-Object { "/reference:$_" }
+$arguments += $sources.FullName
+& $compiler @arguments
+if ($LASTEXITCODE -ne 0) { throw 'Zone Asphalt compilation failed.' }
 
-    $arguments = @('/nologo', '/target:library', '/optimize+', "/out:$dll")
-    $arguments += ($references + @($api, $harmony)) | ForEach-Object { "/reference:$_" }
-    $arguments += $sources.FullName
-    & $compiler @arguments
-    if ($LASTEXITCODE -ne 0) { throw "$name compilation failed." }
-
-    Copy-Item -LiteralPath $api, (Join-Path $PSScriptRoot 'LICENSE'),
-        (Join-Path $PSScriptRoot 'THIRD-PARTY-NOTICES.txt') -Destination $stagedMod
-    $releaseZip = Join-Path $dist "$name.zip"
-    $zipFiles = "$name.dll", 'CitiesHarmony.API.dll', 'LICENSE', 'THIRD-PARTY-NOTICES.txt'
-    Compress-Archive -LiteralPath ($zipFiles | ForEach-Object { Join-Path $stagedMod $_ }) -DestinationPath $releaseZip -Force
-    Get-FileHash -LiteralPath $releaseZip -Algorithm SHA256
-}
+Copy-Item -LiteralPath $api, (Join-Path $PSScriptRoot 'LICENSE'),
+    (Join-Path $PSScriptRoot 'THIRD-PARTY-NOTICES.txt') -Destination $mod
+$releaseZip = Join-Path $dist 'ZoneAsphalt.zip'
+$zipFiles = 'ZoneAsphalt.dll', 'CitiesHarmony.API.dll', 'LICENSE', 'THIRD-PARTY-NOTICES.txt'
+Compress-Archive -LiteralPath ($zipFiles | ForEach-Object { Join-Path $mod $_ }) -DestinationPath $releaseZip -Force
+Get-FileHash -LiteralPath $releaseZip -Algorithm SHA256

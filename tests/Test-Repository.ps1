@@ -33,8 +33,19 @@ try {
         }
     }
 
-    foreach ($mod in @('ZoneAsphalt', 'DualRoadAccess')) {
-        $source = "mods/$mod/src/"
+    $manifest = Get-Content -LiteralPath 'screenshots/manifest.json' -Raw | ConvertFrom-Json
+    $expectedShots = @($manifest | ForEach-Object { "screenshots/$($_.file)" })
+    $trackedShots = @($files | Where-Object { $_ -like 'screenshots/*.jpg' })
+    if (!$expectedShots -or (Compare-Object $expectedShots $trackedShots)) { throw 'Screenshot index differs from the tracked images.' }
+    foreach ($shot in $manifest) {
+        $path = Join-Path 'screenshots' $shot.file
+        if ((Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash -ne $shot.sha256) {
+            throw "Screenshot digest differs for $path."
+        }
+    }
+    Write-Output "PASS screenshot inventory and digests"
+    foreach ($mod in @('ZoneAsphalt')) {
+        $source = "src/"
         if (!($files | Where-Object { $_.StartsWith($source) -and $_.EndsWith('.cs') })) {
             throw "Missing tracked source for $mod."
         }
