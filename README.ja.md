@@ -6,7 +6,7 @@
 [![実ゲーム・導入](https://img.shields.io/badge/%E5%AE%9F%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%BB%E5%B0%8E%E5%85%A5-253C31?style=for-the-badge)](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/)
 [![Windows版](https://img.shields.io/badge/Windows%E7%89%88-386245?style=for-the-badge)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/download/v0.1.1/ZoneAsphalt.zip)
 
-[![CIの結果](https://img.shields.io/github/actions/workflow/status/Sunwood-ai-labs/cs1-zone-asphalt/repo-qa.yml?branch=main&style=for-the-badge&label=CI&logo=github&labelColor=253C31)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml)
+[![CIの結果](https://img.shields.io/github/actions/workflow/status/Sunwood-ai-labs/cs1-zone-asphalt/repo-qa.yml?branch=main&style=for-the-badge&label=CI&labelColor=253C31)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml)
 [![リリース](https://img.shields.io/badge/%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9-46574E?style=for-the-badge)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1)
 [![貢献ガイド](https://img.shields.io/badge/%E8%B2%A2%E7%8C%AE%E3%82%AC%E3%82%A4%E3%83%89-46574E?style=for-the-badge)](CONTRIBUTING.md)
 

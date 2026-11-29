@@ -3,12 +3,12 @@
 [![Zone Asphalt logo beside matching before and after game captures](screenshots/header.jpg)](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/)
 
 [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-46574E?style=for-the-badge)](README.ja.md)
-[![Demo & Install](https://img.shields.io/badge/Demo%20%26%20Install-253C31?style=for-the-badge)](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/)
+[![Demo & Install](https://img.shields.io/badge/Demo%20%26%20Setup-253C31?style=for-the-badge)](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/)
 [![Windows ZIP](https://img.shields.io/badge/Windows%20ZIP-386245?style=for-the-badge)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/download/v0.1.1/ZoneAsphalt.zip)
 
-[![CI status](https://img.shields.io/github/actions/workflow/status/Sunwood-ai-labs/cs1-zone-asphalt/repo-qa.yml?branch=main&style=for-the-badge&label=CI&logo=github&labelColor=253C31)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml)
-[![Release notes](https://img.shields.io/badge/Release%20notes-46574E?style=for-the-badge)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1)
-[![Contributing](https://img.shields.io/badge/Contributing-46574E?style=for-the-badge)](CONTRIBUTING.md)
+[![CI status](https://img.shields.io/github/actions/workflow/status/Sunwood-ai-labs/cs1-zone-asphalt/repo-qa.yml?branch=main&style=for-the-badge&label=CI&labelColor=253C31)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml)
+[![Release notes](https://img.shields.io/badge/Release-46574E?style=for-the-badge)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1)
+[![Contributing](https://img.shields.io/badge/Contribute-46574E?style=for-the-badge)](CONTRIBUTING.md)
 
 Zone Asphalt automatically paves zoned ground in Cities: Skylines (2015). It also uses existing paving and elevated road geometry to fill narrow grassy gaps.
 
