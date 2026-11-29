@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Zone Asphalt · Cities: Skylines</title>
+ <meta name="description" content="Automatically pave zoned land in Cities: Skylines. Narrow grass gaps around the pavement can be filled, too.">
+ <meta property="og:title" content="Zone Asphalt">
+ <meta property="og:image" content="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/screenshots/header.jpg">
+ <link rel="canonical" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/">
+ <link rel="alternate" hreflang="en" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/">
+ <link rel="alternate" hreflang="ja" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/">
+ <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="asphalt">
+<a class="skip" href="#content">Skip to content</a>
+<header>
+ <nav class="nav container" aria-label="Main navigation">
+  <a class="brand" href="./">Zone Asphalt</a>
+  <div class="navlinks">
+   <a href="#demo">Game demo</a>
+   <a href="#install">Install</a>
+   <a href="./ja/" lang="ja">日本語</a>
+  </div>
+ </nav>
+</header>
+<main id="content">
+ <div class="hero container">
+  <img class="hero-banner" src="./screenshots/header.jpg" alt="Zone Asphalt · Cities: Skylines gameplay" width="1440" height="480" fetchpriority="high">
+  <div class="hero-copy">
+   <h1>Pave the ground as you zone.</h1>
+   <div>
+    <p class="lead">Automatically pave zoned land in Cities: Skylines. Narrow grass gaps around the pavement can be filled, too.</p>
+    <div class="buttons">
+     <a class="primary" href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/download/v0.1.1/ZoneAsphalt.zip">Download for Windows</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1">Release notes</a>
+    </div>
+    <p class="context">Cities: Skylines (2015) · v0.1.1</p>
+   </div>
+  </div>
+ </div>
+ <section id="demo">
+  <div class="container">
+   <div class="section-head">
+    <h2>One camera, three zoning states</h2>
+    <p>In the Windows build, four residential cells changed from grass to asphalt when zoned and returned to grass when cleared.</p>
+   </div>
+   <fieldset class="compare">
+  <legend class="sr-only">Choose a zoning state</legend>
+  <input type="radio" name="state" id="before" checked><label for="before">Before zoning</label>
+  <input type="radio" name="state" id="after"><label for="after">Residential zoning applied</label>
+  <input type="radio" name="state" id="cleared"><label for="cleared">Zoning cleared</label>
+  <div class="frames">
+   <figure class="shot before">
+ <a href="./screenshots/zone-before.jpg"><img src="./screenshots/zone-before.jpg" alt="Grass before the zone is painted." width="1120" height="570" loading="lazy"></a>
+ <figcaption>Grass before the zone is painted.</figcaption>
+</figure>
+   <figure class="shot after">
+ <a href="./screenshots/zone-after.jpg"><img src="./screenshots/zone-after.jpg" alt="The same patch paved by Zone Asphalt." width="1120" height="570" loading="lazy"></a>
+ <figcaption>The same patch paved by Zone Asphalt.</figcaption>
+</figure>
+   <figure class="shot cleared">
+ <a href="./screenshots/zone-cleared.jpg"><img src="./screenshots/zone-cleared.jpg" alt="Grass returns when zoning is cleared." width="1120" height="570" loading="lazy"></a>
+ <figcaption>Grass returns when zoning is cleared.</figcaption>
+</figure>
+  </div>
+ </fieldset>
+
+  </div>
+ </section>
+ <section aria-labelledby="gap-heading">
+  <div class="container">
+   <div class="section-head"><h2 id="gap-heading">Narrow gaps between paved areas</h2><p>The same-camera comparison below comes from the earlier development build.</p></div>
+   <div class="shot-grid"><figure class="">
+ <a href="./screenshots/gap-before.jpg"><img src="./screenshots/gap-before.jpg" alt="Before gap filling" width="1400" height="540" loading="lazy"></a>
+ <figcaption>Before gap filling</figcaption>
+</figure><figure class="">
+ <a href="./screenshots/gap-after.jpg"><img src="./screenshots/gap-after.jpg" alt="After gap filling" width="1400" height="540" loading="lazy"></a>
+ <figcaption>After gap filling</figcaption>
+</figure></div>
+  </div>
+ </section>
+ <section id="install">
+  <div class="install container">
+   <h2>Install on Windows</h2>
+   <div>
+    <ol>
+     <li>Subscribe to and enable <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402">Harmony 2</a>.</li>
+     <li>Download ZoneAsphalt.zip and extract it into <code>%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\ZoneAsphalt\</code></li>
+     <li>Restart the game, enable Zone Asphalt in Content Manager and open a copy of your city.</li>
+    </ol>
+    <div class="install-links">
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/README.md">Complete guide</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/docs/troubleshooting.md">Troubleshooting</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/docs/verification.md">Verification</a>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="container"><a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt">Source on GitHub</a> · <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/LICENSE">MIT</a></div>
+</footer>
+</body>
+</html>

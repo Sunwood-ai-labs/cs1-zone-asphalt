@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Zone Asphalt · Cities: Skylines</title>
+ <meta name="description" content="Cities: Skylines 初代で、ゾーンを指定した地面を自動舗装します。舗装の間に残った細い芝の隙間も補完します。">
+ <meta property="og:title" content="Zone Asphalt">
+ <meta property="og:image" content="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/screenshots/header.jpg">
+ <link rel="canonical" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/">
+ <link rel="alternate" hreflang="en" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/">
+ <link rel="alternate" hreflang="ja" href="https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/">
+ <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="asphalt">
+<a class="skip" href="#content">本文へ移動</a>
+<header>
+ <nav class="nav container" aria-label="メインナビゲーション">
+  <a class="brand" href="./">Zone Asphalt</a>
+  <div class="navlinks">
+   <a href="#demo">実ゲーム画面</a>
+   <a href="#install">導入</a>
+   <a href="../" lang="en">English</a>
+  </div>
+ </nav>
+</header>
+<main id="content">
+ <div class="hero container">
+  <img class="hero-banner" src="../screenshots/header.jpg" alt="Zone Asphalt · Cities: Skylinesの実ゲーム画面" width="1440" height="480" fetchpriority="high">
+  <div class="hero-copy">
+   <h1>ゾーンを塗ると、地面が舗装される。</h1>
+   <div>
+    <p class="lead">Cities: Skylines 初代で、ゾーンを指定した地面を自動舗装します。舗装の間に残った細い芝の隙間も補完します。</p>
+    <div class="buttons">
+     <a class="primary" href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/download/v0.1.1/ZoneAsphalt.zip">Windows版を入手</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1">リリースノート</a>
+    </div>
+    <p class="context">Cities: Skylines (2015) · v0.1.1</p>
+   </div>
+  </div>
+ </div>
+ <section id="demo">
+  <div class="container">
+   <div class="section-head">
+    <h2>同じ画角で、指定前・指定後・解除後</h2>
+    <p>Windows配布版で住宅ゾーンを4マス指定すると舗装され、解除すると芝に戻りました。</p>
+   </div>
+   <fieldset class="compare">
+  <legend class="sr-only">ゾーンの状態を選ぶ</legend>
+  <input type="radio" name="state" id="before" checked><label for="before">指定前</label>
+  <input type="radio" name="state" id="after"><label for="after">住宅ゾーンを指定</label>
+  <input type="radio" name="state" id="cleared"><label for="cleared">指定を解除</label>
+  <div class="frames">
+   <figure class="shot before">
+ <a href="../screenshots/zone-before.jpg"><img src="../screenshots/zone-before.jpg" alt="ゾーンを指定する前の芝。" width="1120" height="570" loading="lazy"></a>
+ <figcaption>ゾーンを指定する前の芝。</figcaption>
+</figure>
+   <figure class="shot after">
+ <a href="../screenshots/zone-after.jpg"><img src="../screenshots/zone-after.jpg" alt="住宅ゾーンを指定すると同じ場所が舗装される。" width="1120" height="570" loading="lazy"></a>
+ <figcaption>住宅ゾーンを指定すると同じ場所が舗装される。</figcaption>
+</figure>
+   <figure class="shot cleared">
+ <a href="../screenshots/zone-cleared.jpg"><img src="../screenshots/zone-cleared.jpg" alt="ゾーンを解除すると芝に戻る。" width="1120" height="570" loading="lazy"></a>
+ <figcaption>ゾーンを解除すると芝に戻る。</figcaption>
+</figure>
+  </div>
+ </fieldset>
+
+  </div>
+ </section>
+ <section aria-labelledby="gap-heading">
+  <div class="container">
+   <div class="section-head"><h2 id="gap-heading">舗装の間に残る細い隙間</h2><p>開発時のゲーム画面を同じ画角で比較しています。</p></div>
+   <div class="shot-grid"><figure class="">
+ <a href="../screenshots/gap-before.jpg"><img src="../screenshots/gap-before.jpg" alt="隙間補完前" width="1400" height="540" loading="lazy"></a>
+ <figcaption>隙間補完前</figcaption>
+</figure><figure class="">
+ <a href="../screenshots/gap-after.jpg"><img src="../screenshots/gap-after.jpg" alt="隙間補完後" width="1400" height="540" loading="lazy"></a>
+ <figcaption>隙間補完後</figcaption>
+</figure></div>
+  </div>
+ </section>
+ <section id="install">
+  <div class="install container">
+   <h2>Windowsへの導入</h2>
+   <div>
+    <ol>
+     <li><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2040656402">Harmony 2</a> を購読して、コンテンツマネージャーで有効にします。</li>
+     <li>ZoneAsphalt.zip をダウンロードし、次のフォルダーへ展開します。 <code>%LOCALAPPDATA%\Colossal Order\Cities_Skylines\Addons\Mods\ZoneAsphalt\</code></li>
+     <li>ゲームを再起動し、コンテンツマネージャーで Zone Asphalt を有効にします。街の複製で試せます。</li>
+    </ol>
+    <div class="install-links">
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/README.ja.md">導入・ビルド手順</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/docs/troubleshooting.ja.md">トラブルシューティング</a>
+     <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/docs/verification.md">検証記録</a>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="container"><a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt">GitHubのソース</a> · <a href="https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/blob/main/LICENSE">MIT</a></div>
+</footer>
+</body>
+</html>

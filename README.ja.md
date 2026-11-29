@@ -1,6 +1,10 @@
 # Zone Asphalt
 
-[English](README.md) · [Windows版を入手](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/latest) · [スクリーンショット](docs/screenshots.ja.md)
+[![Zone Asphalt。ゾーン指定前の芝と指定後の舗装を同じ画角で比較。](screenshots/header.jpg)](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/)
+
+[English](README.md) · [実ゲームの紹介ページ](https://sunwood-ai-labs.github.io/cs1-zone-asphalt/ja/) · [Windows版を入手](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/download/v0.1.1/ZoneAsphalt.zip)
+
+[![リポジトリの検査](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml/badge.svg?branch=main)](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/actions/workflows/repo-qa.yml) · [リリース](https://github.com/Sunwood-ai-labs/cs1-zone-asphalt/releases/tag/v0.1.1) · [貢献ガイド](CONTRIBUTING.md)
 
 Cities: Skylines 初代で、ゾーンに指定した地面を自動で舗装するMODです。周囲の舗装や高架道路の形を使って、狭い芝の隙間も埋めます。
 

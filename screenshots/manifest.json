@@ -48,5 +48,16 @@
     "originalSha256": "579c6ec2d7858a4e95dd3a3709e6bb70381e80931850e6c02954bc9f08292b49",
     "description": "Same camera after enabling automatic gap infill.",
     "sha256": "47c7246d47a729e11967a39dfc9d43b1c1f6ce8afe762b286a66a5522df07210"
+  },
+  {
+    "file": "header.jpg",
+    "build": "documentation composite",
+    "dimensions": "1440x480",
+    "description": "Product header composed from real gameplay captures.",
+    "sourceSha256": [
+      "40cc2429e1b8739f6e2c5f8f7bb763d2cb3b87f32cb4a37b0b01e1f52feecdae",
+      "91384e83b43775cd5f91f392349aa2547ab3757f36898013391e1811df49ec2d"
+    ],
+    "sha256": "732640dba23718023d3ebd900d62142fa719eac5180581303fc47b7544852fc4"
   }
 ]
